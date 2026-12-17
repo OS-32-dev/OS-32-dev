@@ -1,5 +1,5 @@
 # Hi, I'm Olivia 
-<a href="www.linkedin.com/in/oliviajscott32/"><img src="https://img.shields.io/badge/LinkedIn%20-%20blue?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=blue&color=blue" /></a>
+<a href="https://www.linkedin.com/in/oliviajscott32/"><img src="https://img.shields.io/badge/LinkedIn%20-%20blue?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=blue&color=blue" /></a>
 
 I am a recent graduate with experience in technical deployments, leading cross-functional teams, and an interest in solving complex problems.
 
